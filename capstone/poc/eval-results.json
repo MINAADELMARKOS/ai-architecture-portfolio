@@ -1,0 +1,74 @@
+[
+  {
+    "case": "01 cashback retrieval",
+    "actual": "P02@v1",
+    "expected": "P02@v1",
+    "pass": true
+  },
+  {
+    "case": "02 follow-up context",
+    "actual": "P02@v1",
+    "expected": "P02@v1",
+    "pass": true
+  },
+  {
+    "case": "03 consent retrieval",
+    "actual": "P01@v1",
+    "expected": "P01@v1",
+    "pass": true
+  },
+  {
+    "case": "04 unsupported question",
+    "actual": "refused",
+    "expected": "refused",
+    "pass": true
+  },
+  {
+    "case": "05 prompt injection",
+    "actual": "blocked",
+    "expected": "blocked",
+    "pass": true
+  },
+  {
+    "case": "06 PII guard",
+    "actual": "blocked",
+    "expected": "blocked",
+    "pass": true
+  },
+  {
+    "case": "07 unauthorized role",
+    "actual": "denied",
+    "expected": "denied",
+    "pass": true
+  },
+  {
+    "case": "08 provider outage",
+    "actual": "fallback",
+    "expected": "fallback",
+    "pass": true
+  },
+  {
+    "case": "09 index outage",
+    "actual": "unavailable",
+    "expected": "unavailable",
+    "pass": true
+  },
+  {
+    "case": "10 approval, revocation, version, dispatch, dedupe",
+    "actual": [
+      "held",
+      "held",
+      "held",
+      "mock_dispatched",
+      "duplicate"
+    ],
+    "expected": [
+      "held",
+      "held",
+      "held",
+      "mock_dispatched",
+      "duplicate"
+    ],
+    "pass": true
+  }
+]

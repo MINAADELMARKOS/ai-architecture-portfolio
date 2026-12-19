@@ -1,0 +1,11 @@
+PASS | 01 cashback retrieval | P02@v1
+PASS | 02 follow-up context | P02@v1
+PASS | 03 consent retrieval | P01@v1
+PASS | 04 unsupported question | refused
+PASS | 05 prompt injection | blocked
+PASS | 06 PII guard | blocked
+PASS | 07 unauthorized role | denied
+PASS | 08 provider outage | fallback
+PASS | 09 index outage | unavailable
+PASS | 10 approval, revocation, version, dispatch, dedupe | ['held', 'held', 'held', 'mock_dispatched', 'duplicate']
+10/10 passed; deterministic offline smoke gate only.
